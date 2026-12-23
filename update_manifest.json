@@ -1,0 +1,9 @@
+{
+  "Version": "13.3.2",
+  "ReleaseDate": "23/12/2026 12:25",
+  "ReleaseNotes": "Bản phát hành addinQ v13.3.2 (Revit 2021-2026): Sửa triệt để lỗi máy khác không dùng chung Google Drive không nhận được thông báo cập nhật — chuyển nguồn phát hành tự động sang kênh công khai GitHub Releases (mquangbl809/addinQ-releases) hoạt động trên mọi máy không cần token hay Google Drive; bổ sung kiểm tra Drive Cloud vào StartupCheck Windows; cải tiến tải ZIP an toàn có kiểm tra định dạng & báo lỗi rõ khi mất kết nối; giữ toàn bộ tính năng v13.3.1 (Link Design Option Shift+Click & chỉnh trực tiếp View Template, VN2000, Mặt đứng Nội thất, Dim 3 Lớp, Auto Tag, Dàn trang Viewport, QCVN/TCVN, Chi tiết -> Legend AI, Link Excel/Word).",
+  "GitHubRepoUrl": "https://github.com/mquangbl809/addinQ-releases",
+  "PackageFileName": "addinQ_latest_WebSafe.zip",
+  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/main/addinQ_latest_WebSafe.zip",
+  "PackageGoogleDriveUrl": ""
+}
