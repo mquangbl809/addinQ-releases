@@ -1,7 +1,7 @@
 {
-  "Version": "13.3.3",
-  "ReleaseDate": "23/12/2026 14:00",
-  "ReleaseNotes": "Bản phát hành addinQ v13.3.3 (Revit 2021-2026): Thêm chế độ \"Giữ nguyên VN2000_SoHieu đã nhập sẵn trong Revit\" trong công cụ Toạ Độ VN-2000 — chỉ cập nhật lại 3 mục Cạnh, X, Y (và thứ tự sắp xếp ẩn VN2000_STT), không ghi đè VN2000_SoHieu/Comments/Mark; bổ sung tự động chọn đối tượng đã nhập sẵn VN2000_SoHieu trong View hoặc toàn dự án (chạy được ngay trên Schedule); tuỳ chọn giữ nguyên Schedule hiện có (không xoá khỏi Sheet); tích hợp sẵn kênh tự động cập nhật công khai GitHub Releases (mquangbl809/addinQ-releases).",
+  "Version": "13.3.4",
+  "ReleaseDate": "23/12/2026 14:30",
+  "ReleaseNotes": "Bản phát hành addinQ v13.3.4 (Revit 2021-2026): Sửa lỗi Link Excel tự động đổi dấu phẩy (,) thành dấu chấm (.) và mất định dạng số — đọc đúng mã NumberFormat của từng ô trong file .xlsx (thập phân, hàng nghìn, %, tiền tệ, kế toán, ngày tháng) và bổ sung tuỳ chọn Định dạng số cho từng bảng (Theo Excel/Windows trên máy, Kiểu Việt Nam 1.234,56, Kiểu Quốc tế 1,234.56); giữ nguyên 100% ô dạng Text; giữ đầy đủ tính năng v13.3.3 (chế độ giữ nguyên VN2000_SoHieu).",
   "GitHubRepoUrl": "https://github.com/mquangbl809/addinQ-releases",
   "PackageFileName": "addinQ_latest_WebSafe.zip",
   "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/main/addinQ_latest_WebSafe.zip",
