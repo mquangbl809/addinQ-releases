@@ -1,9 +1,9 @@
 {
-  "Version": "13.3.5",
-  "ReleaseDate": "27/12/2026 10:41",
-  "ReleaseNotes": "Bản phát hành addinQ v13.3.5 (Revit 2021-2026): Thêm Quản Lý Xuất Bản Vẽ (PDF & CAD) trong tab Xuất Model — xuất chỉ PDF, chỉ CAD (DWG), hoặc cả 2; quản lý đặt tên PDF khi xuất rời (mẫu token {SheetNumber}, {SheetName}, {Revision}, {Date}, {ProjectNumber}, {ProjectName}, {Param:...}, tiền tố/hậu tố, tìm/thay, bỏ dấu, IN HOA, lưu mẫu); cho chọn phần mềm xuất PDF (Revit Built-in PDF 2022+ hoặc máy in PDF ảo trên Windows); xuất CAD giống mặc định Revit (Export Setup, Automatic Long/Short, Xref); bổ sung chế độ xuất song song PDF + CAD & tách thư mục \\PDF, \\CAD. Gắn tag cố định để tải đúng bản mới không trễ cache.",
+  "Version": "13.3.6",
+  "ReleaseDate": "27/12/2026 13:42",
+  "ReleaseNotes": "Bản phát hành addinQ v13.3.6 (Revit 2021-2026): Thêm nút tích chọn \"Tự động lưu không hỏi lại (không hiện hộp thoại Save As)\" khi xuất PDF rời; sửa lỗi hết thời gian chờ / không lưu được file với máy in PDF ảo (chỉ bật PrintToFile cho Microsoft Print to PDF, tắt cho PDF24/Adobe/CutePDF/Bullzip/PDFCreator/Foxit/Bluebeam để không xuất ra PostScript lỗi; đặt rõ PrintRange.Current; tự cấu hình AutoSave & khôi phục Registry sau khi xuất; tự điền & nhấn Save trên hộp thoại Save As dự phòng; hỗ trợ nhận diện & đổi tên file spooler và không làm đơ giao diện Revit khi chờ).",
   "GitHubRepoUrl": "https://github.com/mquangbl809/addinQ-releases",
   "PackageFileName": "addinQ_latest_WebSafe.zip",
-  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.5/addinQ_latest_WebSafe.zip",
+  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.6/addinQ_latest_WebSafe.zip",
   "PackageGoogleDriveUrl": ""
 }
