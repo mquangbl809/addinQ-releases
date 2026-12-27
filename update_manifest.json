@@ -1,9 +1,9 @@
 {
-  "Version": "13.3.6",
-  "ReleaseDate": "27/12/2026 13:42",
-  "ReleaseNotes": "Bản phát hành addinQ v13.3.6 (Revit 2021-2026): Thêm nút tích chọn \"Tự động lưu không hỏi lại (không hiện hộp thoại Save As)\" khi xuất PDF rời; sửa lỗi hết thời gian chờ / không lưu được file với máy in PDF ảo (chỉ bật PrintToFile cho Microsoft Print to PDF, tắt cho PDF24/Adobe/CutePDF/Bullzip/PDFCreator/Foxit/Bluebeam để không xuất ra PostScript lỗi; đặt rõ PrintRange.Current; tự cấu hình AutoSave & khôi phục Registry sau khi xuất; tự điền & nhấn Save trên hộp thoại Save As dự phòng; hỗ trợ nhận diện & đổi tên file spooler và không làm đơ giao diện Revit khi chờ).",
+  "Version": "13.3.7",
+  "ReleaseDate": "27/12/2026 13:59",
+  "ReleaseNotes": "Bản phát hành addinQ v13.3.7 (Revit 2021-2026): Sửa lỗi 'The PrintToFile property cannot be set to false while the printer is Virtual' khi chọn Adobe PDF và các máy in PDF ảo khác — tự đọc PrintManager.IsVirtual sau khi SelectNewPrintDriver/Apply (giữ PrintToFile=true cho máy in Virtual); thêm file đệm thuần ASCII (%TEMP%\\addinQ_pdf_stage) để tránh lỗi Unicode tiếng Việt và khóa đồng bộ OneDrive; kiểm tra chữ ký %PDF- + %%EOF bằng FileShare.ReadWrite; hỗ trợ PrinterJobControl (Revit.exe & splwow64.exe) cho Adobe PDF, Bluebeam Registry và quét thư mục mặc định dự phòng (Documents/Desktop/thư mục driver cũ); chuyển Win32 watcher sang SendMessageTimeout/PostMessage không chặn.",
   "GitHubRepoUrl": "https://github.com/mquangbl809/addinQ-releases",
   "PackageFileName": "addinQ_latest_WebSafe.zip",
-  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.6/addinQ_latest_WebSafe.zip",
+  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.7/addinQ_latest_WebSafe.zip",
   "PackageGoogleDriveUrl": ""
 }
