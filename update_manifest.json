@@ -1,9 +1,9 @@
 {
-  "Version": "13.3.9",
-  "ReleaseDate": "29/12/2026 10:41",
-  "ReleaseNotes": "Bản phát hành addinQ v13.3.9 (Revit 2021-2026): Sửa lỗi PDF-XChange (Standard / Lite / Printer V5–V11) vẫn hỏi hộp thoại Save As khi bật Tự động lưu không hỏi lại — bổ sung tự động cấu hình trực tiếp pdfSaver.exe / pdfSaverL.exe bằng /DumpOptions + /SetOptions (tắt Save.ShowSaveDialog, Save.UseLastPath, Save.RunApp; đặt Save.SaveType=2, Save.WhenExists=1, Save.Path, Save.File cho từng tờ; tự kiểm tra lại ở tờ đầu và fallback inline nếu driver bỏ qua file cấu hình; tự khôi phục cài đặt gốc sau khi xuất xong). Gia cố thêm Win32 dialog watcher cho hộp thoại Save As hiện đại trên Windows 10/11 (IFileSaveDialog / pdfSaver): loại trừ thanh địa chỉ & ô tìm kiếm, chọn đúng ô File name theo điểm ưu tiên (EDT1/CMB13/FloatNotifySink), gửi EN_CHANGE, kiểm tra lại nội dung ô tên file, đưa hộp thoại lên foreground và thử lại tối đa 8 lần (BM_CLICK + WM_COMMAND + Enter). Bổ sung từ khoá \"xchange\" khi lọc máy in PDF. Giữ đầy đủ bản sửa lỗi v13.3.8 (lọc Bộ bản vẽ) và v13.3.7 (Adobe PDF / PrintManager.IsVirtual).",
+  "Version": "13.3.10",
+  "ReleaseDate": "29/12/2026 13:43",
+  "ReleaseNotes": "Bản phát hành addinQ v13.3.10 (Revit 2021-2026): (1) Chuyển Phase: hỗ trợ đệ quy Group, Group lồng nhau, AssemblyInstance và SubComponent; sắp xếp Phase theo trình tự thời gian (doc.Phases) và chọn sẵn Phase của View hiện tại; tự xếp thứ tự Host <-> Insert và tự kéo kèm cửa/lỗ mở sớm hơn phase đích; tự xoá Phase Demolished xung đột; bổ sung IFailuresPreprocessor xoá warning an toàn và cô lập lỗi theo cụm trong 1 TransactionGroup. (2) Auto Join: bổ sung giao diện WPF (chọn Đang chọn / View hiện tại / Toàn dự án, Tường/Sàn/Trần, cùng Type), fallback lấy Trần theo Level của Floor Plan, lọc Curtain Wall / Stacked Wall / Worksharing / Group nhiều instance / Design Option / Phase / khoảng cách SegmentDistance2D, commit theo lô 50 cặp + fallback từng cặp + kiểm tra AreElementsJoined. (3) Xuất PDF: lọc tuyệt đối máy in thực tế / máy in mạng UNC / Fax / OneNote / XPS tránh in nhầm, tự đóng cảnh báo print settings không tương thích của Revit, và sửa triệt để PDF-XChange Lite tự động lưu đúng tên addinQ không cần bấm Save (đọc control con cross-process bằng WM_GETTEXT, tự tắt Run Viewer / Append, kích hoạt hộp thoại an toàn và bấm Save nhiều tầng cả khi xuất gộp lẫn xuất rời từng tờ).",
   "GitHubRepoUrl": "https://github.com/mquangbl809/addinQ-releases",
   "PackageFileName": "addinQ_latest_WebSafe.zip",
-  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.9/addinQ_latest_WebSafe.zip",
+  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.10/addinQ_latest_WebSafe.zip",
   "PackageGoogleDriveUrl": ""
 }
