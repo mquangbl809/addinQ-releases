@@ -1,9 +1,9 @@
 {
-  "Version": "13.3.7",
-  "ReleaseDate": "27/12/2026 13:59",
-  "ReleaseNotes": "Bản phát hành addinQ v13.3.7 (Revit 2021-2026): Sửa lỗi 'The PrintToFile property cannot be set to false while the printer is Virtual' khi chọn Adobe PDF và các máy in PDF ảo khác — tự đọc PrintManager.IsVirtual sau khi SelectNewPrintDriver/Apply (giữ PrintToFile=true cho máy in Virtual); thêm file đệm thuần ASCII (%TEMP%\\addinQ_pdf_stage) để tránh lỗi Unicode tiếng Việt và khóa đồng bộ OneDrive; kiểm tra chữ ký %PDF- + %%EOF bằng FileShare.ReadWrite; hỗ trợ PrinterJobControl (Revit.exe & splwow64.exe) cho Adobe PDF, Bluebeam Registry và quét thư mục mặc định dự phòng (Documents/Desktop/thư mục driver cũ); chuyển Win32 watcher sang SendMessageTimeout/PostMessage không chặn.",
+  "Version": "13.3.8",
+  "ReleaseDate": "29/12/2026 10:22",
+  "ReleaseNotes": "Bản phát hành addinQ v13.3.8 (Revit 2021-2026): Sửa triệt để lỗi xuất nhầm toàn bộ bản vẽ khi chọn Bộ bản vẽ (ví dụ chọn bộ REV.10 có 2 tờ nhưng vẫn xuất cả 182 tờ) — mặc định không tự tích toàn bộ Sheet (chỉ tích Sheet đang mở nếu mở từ Sheet); khi đổi Bộ bản vẽ sẽ tự động bỏ tích các tờ ngoài bộ và chỉ tích đúng các tờ trong bộ; nút Bỏ chọn bỏ tích sạch toàn bộ kể cả tờ đang ẩn bởi bộ lọc; nút Xuất Bản Vẽ hiển thị rõ số lượng thực tế sẽ xuất (VD: Xuất Bản Vẽ (2)) và hỏi xác nhận nếu còn bản vẽ được tích nhưng đang bị ẩn bởi bộ lọc tìm kiếm; sửa lỗi chồng chữ giữa dòng gợi ý Shift+Click và số lượng đã chọn. Đồng thời cập nhật $Version trong addinQ_setup.ps1 lên 13.3.8 và giữ đầy đủ bản sửa lỗi v13.3.7.",
   "GitHubRepoUrl": "https://github.com/mquangbl809/addinQ-releases",
   "PackageFileName": "addinQ_latest_WebSafe.zip",
-  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.7/addinQ_latest_WebSafe.zip",
+  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.8/addinQ_latest_WebSafe.zip",
   "PackageGoogleDriveUrl": ""
 }
