@@ -1,9 +1,9 @@
 {
-  "Version": "13.3.11",
-  "ReleaseDate": "30/12/2026 15:44",
-  "ReleaseNotes": "Bản phát hành addinQ v13.3.11 (Revit 2021-2026) — nâng cấp toàn diện Diện Tích Annotate: (1) Tự động vẽ Fill màu (FilledRegion) theo biên dạng Sàn/Trần/Room/Area, tuỳ chỉnh không giới hạn số lượng & màu sắc từng loại phòng, độ trong suốt & ẩn viền. (2) Hỗ trợ quét & thống kê tự động các phòng trong Attached Detail Group giống nhau theo Group (chống tính trùng, khử trùng đa view theo AttachedParentId, nhân hệ số theo số lượng Group giống nhau). (3) Nhóm phòng theo Căn hộ / Group, tính tổng diện tích từng căn, DT 1 căn, SL Group & thống kê từng loại phòng (SL, tổng DT, tỷ lệ %). (4) Tạo & quản lý Bảng diện tích trên Revit Schedule / Drafting View / Active View (tự mở rộng 6/7 cột khi có Group lặp), tích hợp nút tích 'Cập nhật diện tích phòng' để đồng bộ diện tích thực tế, TextNote & Fill trước khi làm mới bảng.",
+  "Version": "13.3.12",
+  "ReleaseDate": "31/12/2026 08:45",
+  "ReleaseNotes": "Bản phát hành addinQ v13.3.12 (Revit 2021-2026) — nâng cấp Diện Tích Annotate: (1) Xuất Excel (.xlsx) 3 sheet chuẩn OpenXML (Chi tiết Căn hộ, Tổng hợp Căn hộ, Thống kê Loại phòng) không phụ thuộc DLL ngoài, có ô màu swatch theo loại phòng, công thức động (SUM, nhân SL Group, DT TB, Tỷ lệ %), cố định tiêu đề, tự giãn cột & khổ in A4 ngang. (2) Sửa tên phòng & căn hộ đã có (inline trực tiếp trên bảng hoặc hộp thoại Sửa tên / Đổi tên), tự động đồng bộ theo Model Group & Attached Detail Group (lưu bền vững qua ExtensibleStorage, tuỳ chọn đổi luôn tên GroupType Revit). (3) Chọn hiển thị sáng (highlight giống Select) trực tiếp trên Revit khi bấm chọn dòng phòng / căn hộ / loại phòng (Tự sáng trên Revit, Hiện sáng, Zoom & Về Revit, Bỏ sáng, double-click zoom). (4) Nút 'Cập nhật theo Group' đồng bộ SL Group, diện tích thực tế & màu Fill.",
   "GitHubRepoUrl": "https://github.com/mquangbl809/addinQ-releases",
   "PackageFileName": "addinQ_latest_WebSafe.zip",
-  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.11/addinQ_latest_WebSafe.zip",
+  "PackageDownloadUrl": "https://raw.githubusercontent.com/mquangbl809/addinQ-releases/v13.3.12/addinQ_latest_WebSafe.zip",
   "PackageGoogleDriveUrl": ""
 }
